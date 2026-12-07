@@ -72,24 +72,34 @@ Bolt (bolt.eu) is the Estonian mobility super-app operating ride-hailing, ride b
 
 Everything profiled for Bolt is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/bolt-eu/](https://apis.io/providers/bolt-eu/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (3)
 
-- [Bolt GenericClient API](https://apis.io/apis/bolt-eu/bolt-eu-genericclient-api/) — The GenericClient API from Bolt — 17 operation(s) for genericclient.
-- [Bolt Pim API](https://apis.io/apis/bolt-eu/bolt-eu-pim-api/) — The Pim API from Bolt — 27 operation(s) for pim.
 - [Bolt ValidateLoyaltyCard API](https://apis.io/apis/bolt-eu/bolt-eu-validateloyaltycard-api/) — The ValidateLoyaltyCard API from Bolt — 1 operation(s) for validateloyaltycard.
-- [Bolt Delivery API](https://apis.io/apis/bolt-eu/bolt-eu-bolt-delivery-api-api/) — The Bolt Delivery API API from Bolt — 0 operation(s) for bolt delivery api.
-- [Bolt Food API](https://apis.io/apis/bolt-eu/bolt-eu-bolt-food-api-api/) — The Bolt Food API API from Bolt — 0 operation(s) for bolt food api.
-- [Bolt Stores API](https://apis.io/apis/bolt-eu/bolt-eu-bolt-stores-api-api/) — The Bolt Stores API API from Bolt — 0 operation(s) for bolt stores api.
+- [Bolt Generic Client API](https://apis.io/apis/bolt-eu/bolt-eu-genericclient-api/) — The GenericClient API from Bolt, for genericclient.
+- [Bolt Pim API](https://apis.io/apis/bolt-eu/bolt-eu-pim-api/) — The Pim API from Bolt, for pim.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Bolt Eu Webhooks](https://apis.io/asyncapis/bolt-eu/bolt-eu-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Bolt Eu Agentic Access](https://apis.io/agentic-access/bolt-eu/bolt-eu-agentic-access/)
+- [Bolt Agentic Access](https://apis.io/agentic-access/bolt-eu/bolt-eu-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [SummarizedRequest](https://apis.io/schemas/bolt-eu/bolt-eu-summarized-request/)
+- [SummarizedResponse](https://apis.io/schemas/bolt-eu/bolt-eu-summarized-response/)
 
 #### Collections (3)
 
@@ -99,20 +109,34 @@ Postman and Open Collection request collections.
 - [Bolt Delivery GenericClient Pim API](https://apis.io/collections/bolt-eu/open-bolt-eu-pim-api/)
 - [Bolt Delivery GenericClient ValidateLoyaltyCard API](https://apis.io/collections/bolt-eu/open-bolt-eu-validateloyaltycard-api/)
 
+#### Overlays (3)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Bolt Genericclient Api Phrasing Overlay](https://apis.io/overlays/bolt-eu/bolt-eu-genericclient-api-phrasing-overlay/)
+- [Bolt Pim Api Phrasing Overlay](https://apis.io/overlays/bolt-eu/bolt-eu-pim-api-phrasing-overlay/)
+- [Bolt Validateloyaltycard Api Phrasing Overlay](https://apis.io/overlays/bolt-eu/bolt-eu-validateloyaltycard-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Bolt API Rules](https://apis.io/rules/bolt-eu/bolt-eu-rules/)
+
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Bolt Eu Authentication](https://apis.io/security/bolt-eu/bolt-eu-authentication/)
-- [Bolt Eu Domain Security](https://apis.io/security/bolt-eu/bolt-eu-domain-security/)
-- [Bolt Eu Trust Center](https://apis.io/security/bolt-eu/bolt-eu-trust-center/)
-- [Bolt Eu Vulnerability Disclosure](https://apis.io/security/bolt-eu/bolt-eu-vulnerability-disclosure/)
+- [Bolt Authentication](https://apis.io/security/bolt-eu/bolt-eu-authentication/)
+- [Bolt Domain Security](https://apis.io/security/bolt-eu/bolt-eu-domain-security/)
+- [Bolt Trust Center](https://apis.io/security/bolt-eu/bolt-eu-trust-center/)
+- [Bolt Vulnerability Disclosure](https://apis.io/security/bolt-eu/bolt-eu-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Bolt Eu Plans Pricing](https://apis.io/plans/bolt-eu/bolt-eu-plans-pricing/)
+- [Bolt Plans Pricing](https://apis.io/plans/bolt-eu/bolt-eu-plans-pricing/)
 
 ## Where to find this API
 
@@ -121,22 +145,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://bolt.eu)
 - [Documentation](https://developer.bolt.eu/)
 - [Blog](https://bolt.eu/en/blog/)
+- [Security](https://bolt.eu/en/security/)
+- [Compliance](https://bolt.eu/en/security/)
+- [Privacy policy](https://bolt.eu/en/privacy/)
 - [GitHub](https://github.com/bolteu)
 
 ## API Evangelist rating
 
-**Kin Score 26.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.1** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 41.9 |
+| Contract quality | 49.6 |
 | Contract governance | 0.0 |
-| Operational transparency | 2.6 |
+| Operational transparency | 13.2 |
 | Developer ergonomics | 15.5 |
 | Access clarity | 15.8 |
 
-**Agent readiness 23.3** — agent-aware
+**Agent readiness 24.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -159,6 +186,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 
