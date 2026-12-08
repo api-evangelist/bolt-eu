@@ -75,8 +75,8 @@ Everything profiled for Bolt is published on APIs.io rather than in this reposit
 ### APIs (3)
 
 - [Bolt ValidateLoyaltyCard API](https://apis.io/apis/bolt-eu/bolt-eu-validateloyaltycard-api/) — The ValidateLoyaltyCard API from Bolt — 1 operation(s) for validateloyaltycard.
-- [Bolt Generic Client API](https://apis.io/apis/bolt-eu/bolt-eu-genericclient-api/) — The GenericClient API from Bolt, for genericclient.
-- [Bolt Pim API](https://apis.io/apis/bolt-eu/bolt-eu-pim-api/) — The Pim API from Bolt, for pim.
+- [Bolt Generic Client API](https://apis.io/apis/bolt-eu/bolt-eu-genericclient-api/) — The GenericClient API from Bolt — 17 operation(s) for genericclient.
+- [Bolt Pim API](https://apis.io/apis/bolt-eu/bolt-eu-pim-api/) — The Pim API from Bolt — 27 operation(s) for pim.
 
 ### Published properties
 
@@ -144,6 +144,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://bolt.eu)
 - [Documentation](https://developer.bolt.eu/)
+- [API reference](https://developer.bolt.eu/)
+- [Support](https://bolt.eu/en/support/)
 - [Blog](https://bolt.eu/en/blog/)
 - [Security](https://bolt.eu/en/security/)
 - [Compliance](https://bolt.eu/en/security/)
@@ -152,18 +154,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 30.1** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 33.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 49.6 |
-| Contract governance | 0.0 |
-| Operational transparency | 13.2 |
+| Contract quality | 56.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 15.5 |
-| Access clarity | 15.8 |
+| Access clarity | 17.0 |
 
-**Agent readiness 24.9** — agent-aware
+**Agent readiness 24.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -176,7 +178,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -188,6 +190,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 
